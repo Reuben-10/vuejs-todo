@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Custom button styles for the todo app */
+.all-button {
+  @apply bg-[#44BBA4] text-white px-4 py-2 rounded-[44px] font-medium shadow-md hover:bg-[#3ba693] transition-colors;
+}
+
+.pending-button {
+  @apply bg-[#FDBF46] text-[#5B6097] px-4 py-2 rounded-[44px] font-medium shadow-md hover:bg-[#e5ac3f] transition-colors;
+}
+
+.completed-button {
+  @apply bg-green-500 text-white px-4 py-2 rounded-[44px] font-medium shadow-md hover:bg-green-600 transition-colors;
+}
+
+.add-button {
+  @apply bg-[#F2706D] text-white px-4 py-2 rounded-[44px] font-medium shadow-md hover:bg-[#e05d5a] transition-colors;
+}
+
+.line {
+  @apply w-full h-[4px] bg-gradient-to-r from-[#44BBA4] via-[#FDBF46] to-[#F2706D] rounded-full;
+}
+
+/* Dark mode adjustments */
+.dark .all-button {
+  @apply bg-[#59D1BA] hover:bg-[#4bc4a8];
+}
+
+.dark .pending-button {
+  @apply bg-[#FFD26F] hover:bg-[#f0c55c];
+}
+
+.dark .line {
+  @apply from-[#59D1BA] via-[#FFD26F] to-[#FF6B6B];
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-gray-800 rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-gray-600 rounded-full hover:bg-gray-500 dark:hover:bg-gray-500;
+}
